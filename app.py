@@ -36,7 +36,7 @@ import requests
 
 headers = {
     "accept": "application/json",
-    "Authorization" : f"Bearer{st.secrets['TMDB_ACCESS_TOKEN']}"
+    "Authorization":f"Bearer {st.secrets['TMDB_ACCESS_TOKEN']}"
 }
 
 def fetch_poster(movie_id):
