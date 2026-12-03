@@ -29,4 +29,6 @@ Machine Learning: Scikit-learn
 Algorithm: Content-Based Filtering
 
 Similarity Measurement: Cosine Similarity
+
+
 CHECK IT OUT https://movie-recommender-qubtcvar2dcbwx722gl3yy.streamlit.app/
